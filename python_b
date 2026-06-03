@@ -1,0 +1,7 @@
+
+
+def addition(a):
+    return a * 2
+
+course = 'enterprise python'
+print(f'i study {course}    and i am loving it')
